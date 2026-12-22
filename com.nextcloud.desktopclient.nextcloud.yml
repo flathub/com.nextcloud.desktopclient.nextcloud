@@ -125,8 +125,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/nextcloud/desktop.git
-        tag: v35.0.6
-        commit: 24f5fe9fa587905ce19f46b54b1f6a61615c384c
+        tag: v35.0.7
+        commit: 8d7865050dbf41e9aa67c02f3dd3a74674cf4623
         x-checker-data:
           type: json
           url: https://api.github.com/repos/nextcloud/desktop/releases/latest
