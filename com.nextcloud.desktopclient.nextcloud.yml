@@ -49,7 +49,7 @@ modules:
           type: anitya
           url-template: https://github.com/frankosterfeld/qtkeychain/archive/$version.tar.gz
           stable-only: true
-          project-id: 4138
+          project-id: 381807
 
   - name: rsvg-convert-shim
     buildsystem: simple
